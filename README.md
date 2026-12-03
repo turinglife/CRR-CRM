@@ -1,1 +1,1 @@
-# Diagnosing-and-Improving-Component-Level-Rejection-in-Generalized-Visual-Grounding
+# CRR-CRM: Diagnosing-and-Improving-Component-Level-Rejection-in-Generalized-Visual-Grounding
